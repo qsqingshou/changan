@@ -1,4 +1,4 @@
-# 交接：岁岁长安 · iOS 原生版
+# 交接：小安车伴 · iOS 原生版
 
 > 新会话接手先读这篇，再读同目录 `AGENTS.md`（更细的约定）。读完就能干活，不用问上下文。
 
@@ -65,7 +65,7 @@ cd /1000/AI/icar-mod/ios-native
 
 1. `./release-ios.sh <版本>`：升版本四个字段 → commit&push → 等 GitHub Actions（macos-15）→
    下载 ipa 到 `分享/` 与夸克「iOS 测试版」→ 发 GitHub Release（资产固定 `iCar-unsigned.ipa`）
-2. 压 `岁岁长安-iOS原生-v<版本>.zip`
+2. 压 `小安车伴-iOS原生-v<版本>.zip`
 3. 拷到 `/1000-1-e8adecdf/我的分享/iOS控车（先下载后解压）/`，`chown 1001:1001`
 4. `./push-update.sh <版本> <build> https://pan.quark.cn/s/99af162ad542 "点「去下载」到网盘拿压缩包（长按压缩包下载后解压）"`
 5. 校验 raw / jsDelivr 两个源
@@ -107,7 +107,7 @@ python3 scripts/gen-web-hashes.py
 gh run list --limit 3         # 看 CI
 ```
 
-日志：手机 文件 App → 岁岁长安 → `bridge.log`（每次网络请求 + 桥调用）。
+日志：手机 文件 App → 小安车伴 → `bridge.log`（每次网络请求 + 桥调用）。
 
 ## 9. 跟用户沟通的约定
 

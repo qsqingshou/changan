@@ -53,7 +53,7 @@ TMP=/tmp/ios-ipa-$BUILD
 rm -rf "$TMP"; mkdir -p "$TMP"
 gh run download "$RUN" -n iCar-unsigned-ipa -D "$TMP"
 
-NAME="岁岁长安-iOS原生-v${VER}-unsigned.ipa"
+NAME="小安车伴-iOS原生-v${VER}-unsigned.ipa"
 cp "$TMP/iCar-unsigned.ipa" "$SHARE/$NAME"
 mkdir -p "$QUARK"
 cp "$TMP/iCar-unsigned.ipa" "$QUARK/$NAME"

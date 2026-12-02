@@ -15,13 +15,13 @@ NOTE="点「去下载」到网盘拿压缩包（长按压缩包下载后解压�
 echo "== 1/5 出包 =="
 ./release-ios.sh "$VER"
 BUILD=$(sed -n 's/.*CURRENT_PROJECT_VERSION: "\([0-9]*\)".*/\1/p' project.yml | head -1)
-IPA="/1000/AI/icar-mod/分享/岁岁长安-iOS原生-v${VER}-unsigned.ipa"
+IPA="/1000/AI/icar-mod/分享/小安车伴-iOS原生-v${VER}-unsigned.ipa"
 [ -f "$IPA" ] || { echo "找不到 ipa：$IPA"; exit 1; }
 
 echo "== 2/5 压缩 =="
 TMP=$(mktemp -d)
 cp "$IPA" "$TMP/"
-ZIP="岁岁长安-iOS原生-v${VER}.zip"
+ZIP="小安车伴-iOS原生-v${VER}.zip"
 (cd "$TMP" && zip -q "$ZIP" "$(basename "$IPA")")
 cp "$TMP/$ZIP" "/1000/AI/icar-mod/分享/$ZIP"
 echo "== 3/5 上传夸克 =="

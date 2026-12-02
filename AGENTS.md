@@ -1,4 +1,4 @@
-# 岁岁长安 · iOS 版（新会话从这里接手）
+# 小安车伴 · iOS 版（新会话从这里接手）
 
 > 交接总览（当前状态 / 待办 / 踩坑 / 发布流程）见同目录 `HANDOFF.md`。
 
@@ -39,7 +39,7 @@ project.yml:  CFBundleShortVersionString / CFBundleVersion（在 info.properties
 底层是四步，手工跑也行：
 
 1. `./release-ios.sh <版本>`：出包（自动升 build、发 GitHub Release、下载 ipa）
-2. 压成 `岁岁长安-iOS原生-v<版本>.zip`（里面就是未签名 ipa）
+2. 压成 `小安车伴-iOS原生-v<版本>.zip`（里面就是未签名 ipa）
 3. 上传到夸克 `/1000-1-e8adecdf/我的分享/iOS控车（先下载后解压）`
 4. `./push-update.sh <版本> <build> https://pan.quark.cn/s/99af162ad542 "点「去下载」到网盘拿压缩包（长按压缩包下载后解压）"`
 
